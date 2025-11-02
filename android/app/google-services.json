@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "444648943745",
+    "project_id": "cuisineafrique-69ba6",
+    "storage_bucket": "cuisineafrique-69ba6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444648943745:android:2b5b3a7cf111cb6a3b5d80",
+        "android_client_info": {
+          "package_name": "com.example.cuisine_afrique"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZURdoFRcTisQTxfmdUCLybFCjuCcx4_Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
