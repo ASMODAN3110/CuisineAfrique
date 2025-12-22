@@ -43,3 +43,106 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Fichiers temporaires Microsoft Office
+~$*
+~WRL*
+*.tmp
+*.temp
+
+# Fichiers de configuration locaux
+local.properties
+*.local
+.env
+.env.local
+.env.*.local
+
+# Fichiers de cache et logs supplémentaires
+*.log.*
+*.cache
+.cache/
+*.pid
+*.seed
+*.pid.lock
+
+# Fichiers de build supplémentaires
+*.apk
+*.aab
+*.ipa
+*.dmg
+*.pkg
+*.deb
+*.rpm
+*.snap
+*.AppImage
+
+# Fichiers de coverage
+coverage/
+*.lcov
+.nyc_output/
+
+# Fichiers de dépendances natives
+*.so
+*.dylib
+*.dll
+
+# Fichiers de configuration IDE supplémentaires
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Fichiers macOS supplémentaires
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Fichiers Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# Fichiers de sauvegarde
+*.bak
+*.backup
+*.old
+*.orig
+*.swp
+*.swo
+*~
+
+# Fichiers de test et debug
+test_driver/**/*.dart.snapshot
+*.test.dart.snapshot
+
+# Fichiers Firebase (optionnel - décommentez si vous ne voulez pas versionner)
+# android/app/google-services.json
+# ios/Runner/GoogleService-Info.plist
+# lib/firebase_options.dart

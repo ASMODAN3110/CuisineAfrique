@@ -3,7 +3,6 @@ import 'package:firebase_core/firebase_core.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_analytics/firebase_analytics.dart';
 import 'firebase_options.dart';
-import 'test_firestore.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -45,27 +44,6 @@ class _CuisineAfricainePageState extends State<CuisineAfricainePage> {
   void initState() {
     super.initState();
     _analytics.logAppOpen();
-  }
-
-  /// 🔹 Fonction pour tester la connexion Firestore
-  Future<void> _testerFirestore() async {
-    try {
-      await _firestore.collection('tests').add({
-        'message': 'Test Firestore réussi 🎯',
-        'timestamp': DateTime.now(),
-      });
-      if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('✅ Firestore fonctionne !')),
-        );
-      }
-    } catch (e) {
-      if (mounted) {
-        ScaffoldMessenger.of(
-          context,
-        ).showSnackBar(SnackBar(content: Text('❌ Erreur Firestore : $e')));
-      }
-    }
   }
 
   /// 🔹 Fonction pour ajouter une recette
@@ -119,20 +97,6 @@ class _CuisineAfricainePageState extends State<CuisineAfricainePage> {
         title: const Text('🍽️ Cuisine Africaine'),
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
         centerTitle: true,
-        actions: [
-          IconButton(
-            icon: const Icon(Icons.bug_report),
-            tooltip: 'Tester Firestore',
-            onPressed: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const TestFirestorePage(),
-                ),
-              );
-            },
-          ),
-        ],
       ),
 
       body: Padding(
